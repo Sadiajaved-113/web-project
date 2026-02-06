@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UR POS - Stock Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Top Navbar -->
+<header class="topbar">
+  <div class="left">
+    <div class="burger" onclick="toggleSidebar()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="tabs">
+      <span><a href="index.html" style="color:white; text-decoration:none;">Dashboard</a></span>
+      
+      <span class="active">Stock Management</span>
+      
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <h2 class="logo">Inventory</h2>
+    <ul class="menu">
+      <li class="heading">Inventory</li>
+      <li>Inventory Stock</li>
+      <li class="active">Stock Management</li>
+      <li>Categories</li>
+      <li>Shelves</li>
+      <li>Warehouse</li>
+
+      <li class="heading">Finance</li>
+      <li>Payments</li>
+      <li>Daily Profits</li>
+      <li>Banks</li>
+      <li>Expense</li>
+
+      <li class="heading">Management</li>
+      <li>User Management</li>
+      <li>Business Details</li>
+      <li>Employee Management</li>
+      <li>Purchase Orders</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    
+
+    <!-- Stats Cards -->
+    <div class="stats-cards">
+      <div class="card">RS 204,300.00<br><small>Total Sales</small></div>
+      <div class="card">9<br><small>Total Customers</small></div>
+      <div class="card">RS 193,200.00<br><small>Today's Sales</small></div>
+      <div class="card">3<br><small>Total Products</small></div>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+      <div class="chart-card">
+        <canvas id="salesTrend"></canvas>
+        <small>Sales Trend</small>
+      </div>
+      <div class="chart-card">
+        <canvas id="topProducts"></canvas>
+        <small>Top Products</small>
+      </div>
+      <div class="chart-card">
+        <canvas id="salesByCustomer"></canvas>
+        <small>Top Sales by Customer</small>
+      </div>
+      <div class="chart-card">
+        <canvas id="stockLevel"></canvas>
+        <small>Top 5 Products Stock Level</small>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+      
+    </div>
+
+  </main>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

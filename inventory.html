@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Stock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="left">
+     
+
+    <nav class="tabs">
+      <span class="active"><a href="index.html" class="tab-link">Dashboard</a></span>
+      <span class="active"><a href="salespanel.html" style="color:white; text-decoration:none;">Sales Panel</a></span>
+      <span class="active"><a href="accounts.html" style="color:white; text-decoration:none;">Accounts</a></span>
+      <span class="active"><a href="cashbook.html" style="color:white; text-decoration:none;">CashBook History</a></span>
+      <span class="active"><a href="inventory.html" style="color:white; text-decoration:none;">Inventory Stock</a></span>
+     
+    </nav>
+  </div>
+</header>
+
+<section class="stock-page">
+
+  <div class="stock-topbar">
+    <button class="stock-btn dark">Import Stock</button>
+
+    <div class="stock-filters">
+      <label>Category:</label>
+      <select>
+        <option>All Categories</option>
+      </select>
+
+      <label>Company:</label>
+      <select>
+        <option>Select a Company</option>
+      </select>
+
+      <button class="stock-btn">Apply Filters</button>
+      <button class="stock-btn outline">Clear Filters</button>
+    </div>
+  </div>
+
+
+  <div class="stock-actions">
+    <div class="stock-search">
+      <label>Search By:</label>
+      <select>
+        <option>Name</option>
+      </select>
+      <input type="text" placeholder="Enter search query">
+      <button class="stock-btn">Search</button>
+    </div>
+
+    <div class="stock-right-actions">
+      <button class="stock-btn">Add Product</button>
+      <button class="stock-btn">Import CSV/XLSX</button>
+      <button class="stock-btn">Export CSV/XLSX</button>
+      <button class="stock-btn">Refresh</button>
+      <button class="stock-btn small">Zoom In</button>
+      <button class="stock-btn small">Zoom Out</button>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="stock-table-wrap">
+    <table class="stock-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Product Code</th>
+          <th>Name</th>
+          <th>Code</th>
+          <th>Category</th>
+          <th>Purchase Price/Pack (RS)</th>
+          <th>Sale Price/Pack (RS)</th>
+          <th>Wholesale Price/Pack</th>
+          <th>Retail Price/Sir</th>
+          <th>Retail Price/Single</th>
+          <th>Sale Price/Single</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>A00001</td>
+          <td>Floor sheet 6 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 9914.03</td>
+          <td>RS 10500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 120.00</td>
+          <td>RS 140.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>A00002</td>
+          <td>Floor sheet 5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 9526.41</td>
+          <td>RS 10000.00</td>
+          <td>RS 0.00</td>
+          <td>RS 116.18</td>
+          <td>RS 130.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>A00003</td>
+          <td>Floor sheet 6.5 FT</td>
+          <td>N/A</td>
+          <td>Sheet</td>
+          <td>RS 10804.60</td>
+          <td>RS 11500.00</td>
+          <td>RS 0.00</td>
+          <td>RS 131.76</td>
+          <td>RS 150.00</td>
+          <td>RS 0.00</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <div class="stock-footer">
+    <span>Total Products on this page: 100</span>
+    <span>Total Stock (Units): 1591230.21</span>
+
+  </div>
+
+</section>
+
+</body>
+</html>

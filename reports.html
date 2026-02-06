@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Reports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="left">
+    
+
+    <nav class="tabs">
+      <span class="active"><a href="index.html" class="tab-link">Dashboard</a></span>
+      <span class="active">Reports</span>
+    </nav>
+  </div>
+</header>
+
+<div class="report-page">
+
+  <!-- Title -->
+  <h2 class="report-title">Advanced Sales and Purchase Reports</h2>
+
+  <!-- Filters  -->
+  <div class="report-filters">
+
+    <div class="filter-row">
+      <label>Report Type</label>
+      <select>
+        <option>Select Report Type</option>
+        <option>Sales by Date</option>
+        <option>Sales by Customer</option>
+        <option>Sales by Product</option>
+        <option>Sales by Category</option>
+        <option>Purchases by Date</option>
+        <option>Purchases by Customer</option>
+        <option>Purchases by Product</option>
+        <option>Inventory Report</option>
+        <option>Customer Credit Transactions</option>
+        <option>Expense Reports</option>
+      </select>
+    </div>
+
+    <div class="filter-row">
+      <label>Filters</label>
+      <input type="text" placeholder="">
+    </div>
+
+  </div>
+
+  <!-- Table  -->
+  <div class="report-content">
+    <!-- Empty  -->
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="report-summary">
+
+    <div class="summary-card">
+      <small>Total Amount</small>
+      <strong>RS 0.00</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Total Discount</small>
+      <strong>RS 0.00</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Total Profit</small>
+      <strong>RS 0.00</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Total Records</small>
+      <strong>0</strong>
+    </div>
+
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="report-actions">
+    <button class="btn-dark">Generate Report</button>
+    <button class="btn-dark">Export to Excel</button>
+    <button class="btn-dark">Export to PDF</button>
+    <button class="btn-dark">Print Report</button>
+  </div>
+
+</div>
+
+</body>
+</html>

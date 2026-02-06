@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="left">
+    
+
+    <nav class="tabs">
+      <span class="active"><a href="index.html" style="color:white; text-decoration:none;">Dashboard</a></span>
+      
+      <span class="active">Sales Panel</span>
+      
+    </nav>
+  </div>
+</header>
+ 
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="left">
+
+    <input type="text" placeholder="Name" class="input">
+    <label>Sale ID</label>
+    <input type="text" value="Auto-generated" class="text">
+  </div>
+
+  <div class="right">
+    <button>Refresh</button>
+    <button>Load Sale</button>
+    <button>Open New Sale</button>
+    <button class="primary">Add Customer</button>
+  </div>
+</div>
+
+<!-- Customer Info -->
+<div class="customer-info">
+  <div>
+    <p><strong>Name:</strong> N/A</p>
+    <p><strong>Address:</strong> N/A</p>
+  </div>
+
+  <div>
+    <p><strong>Phone:</strong> N/A</p>
+    <p><strong>Current Credit:</strong> Rs 0.00</p>
+  </div>
+
+  <div class="remark">
+    <label>Remark</label>
+    <input type="text" placeholder="Enter information here">
+  </div>
+</div>
+
+<!-- Main Content -->
+<div class="content">
+
+  <!-- Table  -->
+  <div class="table-section">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Product</th>
+          <th>Quantity</th>
+          <th>Discount (%)</th>
+          <th>Unit Type</th>
+          <th>Sale Price</th>
+          <th>Total Price</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><input type="text" placeholder="Type or select an option"></td>
+          <td><input type="number" value="1.00"></td>
+          <td><input type="number" value="0.00"></td>
+          <td><input type="text" placeholder="Type or select"></td>
+          <td>0.00</td>
+          <td>RS 0.00</td>
+          <td><button class="danger">Remove</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Products -->
+  <div class="details">
+    <table>
+      <tr><td>Code</td><td>N/A</td></tr>
+      <tr><td>Name</td><td>N/A</td></tr>
+      <tr><td>Category</td><td>N/A</td></tr>
+      <tr><td>Shelf</td><td>N/A</td></tr>
+      <tr><td>Company</td><td>N/A</td></tr>
+      <tr><td>Pack Size</td><td>N/A</td></tr>
+      <tr><td>Purchase Price (Pack)</td><td>N/A</td></tr>
+      <tr><td>Sale Price (Pack)</td><td>N/A</td></tr>
+      <tr><td>Purchase Price (Single)</td><td>N/A</td></tr>
+      <tr><td>Sale Price (Single)</td><td>N/A</td></tr>
+      <tr><td>Stock (Pack)</td><td>N/A</td></tr>
+      <tr><td>Stock (Single)</td><td>N/A</td></tr>
+      <tr><td>Total Stock</td><td>N/A</td></tr>
+    </table>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+
+  <div class="payment">
+    <label>Received Amount</label>
+    <input type="number" value="0">
+    <label>Payment Method</label>
+    <select>
+      <option>Cash</option>
+    </select>
+    <button class="primary">Process Payment</button>
+  </div>
+
+  <div class="summary">
+    <p>Total Before Discount: <strong>RS 0.00</strong></p>
+    <p>Total Discount: <strong>RS 0.00</strong></p>
+  </div>
+
+  <div class="grand-total">
+    RS 0.00
+  </div>
+
+  <div class="options">
+    <label><input type="checkbox"> Print Receipt</label>
+    <label><input type="checkbox"> Save Receipt as PDF</label>
+    <label><input type="checkbox"> Magic</label>
+    <label><input type="checkbox"> Whole sales</label>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UR POS - Purchase Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<header class="topbar">
+  <div class="left">
+    <div class="burger" onclick="toggleSidebar()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="tabs">
+      <span class="active"><a href="salespanel.html" style="color:white; text-decoration:none;">Sales Panel</a></span>
+      <span class="active"><a href="accounts.html" style="color:white; text-decoration:none;">Accounts</a></span>
+      <span class="active"><a href="cashbook.html" style="color:white; text-decoration:none;">CashBook History</a></span>
+      <span class="active"><a href="inventory.html" style="color:white; text-decoration:none;">Inventory Stock</a></span>
+      <span class="active"><a href="stockmanagement.html" style="color:white; text-decoration:none;">Stock Management</a></span>
+
+      <span class="active">Categories</span>
+      <span class="active">Business Details</span>
+      <span class="active"><a href="employee.html" style="color:white; text-decoration:none;">Employee Management</a></span>
+      <span class="active">Purchase Orders</span>
+      <span class="active"><a href="reports.html" style="color:white; text-decoration:none;">Reports</a></span>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <h2 class="logo">Inventory</h2>
+    <ul class="menu">
+      <li class="heading">Inventory</li>
+      <li>Inventory Stock</li>
+      <li>Stock Management</li>
+      <li>Categories</li>
+      <li>Shelves</li>
+      <li>Warehouse</li>
+
+      <li class="heading">Finance</li>
+      <li>Payments</li>
+      <li>Daily Profits</li>
+      <li>Banks</li>
+      <li>Expense</li>
+
+      <li class="heading">Management</li>
+      <li>User Management</li>
+      <li>Business Details</li>
+      <li>Employee Management</li>
+      
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main" id="main-content">
+    <div class="top-nav">
+      <button>Create Purchase Order</button>
+    </div>
+
+    <div class="filters">
+      <input type="date">
+      <input type="date">
+      <input type="text" placeholder="Search by vendor">
+      <input type="text" placeholder="Search by product">
+      <button class="primary">Apply Filter</button>
+      <button class="secondary">Reset</button>
+    </div>
+
+    <div class="status-buttons">
+      <button>Filter Received</button>
+      <button>Filter Pending</button>
+      <button>Reset Status</button>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Order ID</th>
+            <th>Vendor</th>
+            <th>Payment</th>
+            <th>Date</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Products</th>
+            <th>Edit</th>
+            <th>Received</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>53</td>
+            <td>Usman shopping bag</td>
+            <td>Credit</td>
+            <td>2025-11-30</td>
+            <td>22528</td>
+            <td class="pending">Pending</td>
+            <td>Polythene</td>
+            <td><button>Edit</button></td>
+            <td><button class="success">Mark as Received</button></td>
+          </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>54</td>
+                <td>Ali Stationery</td>
+                <td>Cash</td>
+                <td>2025-12-01</td>
+                <td>15000</td>
+                <td class="received">Received</td>
+                <td>Notebooks</td>
+                <td><button>Edit</button></td>
+                <td><button class="disabled" disabled>Mark as Received</button></td>
+            </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

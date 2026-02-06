@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="left">
+    
+
+    <nav class="tabs">
+      <span class="active"><a href="index.html" class="tab-link">Dashboard</a></span>
+      <span class="active">Accounts</span>
+    </nav>
+  </div>
+</header>
+
+<!-- CUSTOMER PAGE  -->
+<div class="customer-page">
+
+  <!-- Header -->
+  <div class="customer-header">
+    <h2>Customer Management</h2>
+
+    <div class="customer-header-actions">
+      <button class="btn-primary">Add Customer</button>
+      <button class="btn-secondary">Advanced Report</button>
+      <button class="btn-secondary">Refresh</button>
+    </div>
+  </div>
+
+  <!-- Filters -->
+  <div class="customer-filters">
+    <input type="text" placeholder="Search by name, phone, or email...">
+
+    <select>
+      <option>All Categories</option>
+    </select>
+
+    <select>
+      <option>All</option>
+    </select>
+
+    <select>
+      <option>All Routes</option>
+    </select>
+  </div>
+
+  <!-- Table -->
+  <div class="customer-table-wrapper">
+    <table class="customer-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Contact Person</th>
+          <th>Phone</th>
+          <th>WhatsApp Number</th>
+          <th>Address</th>
+          <th>Current Credit (RS)</th>
+          <th>Credit Limit (RS)</th>
+          <th>Category</th>
+          <th>Route</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Usman shopping bag</td>
+          <td></td>
+          <td>03000446065</td>
+          <td></td>
+          <td>Club road vehari</td>
+          <td class="customer-negative">RS -257533.00</td>
+          <td>RS 0.00</td>
+          <td>Dealer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Ameer din lather</td>
+          <td></td>
+          <td>03004914604</td>
+          <td></td>
+          <td>Lahore</td>
+          <td class="customer-negative">RS -321401.00</td>
+          <td>RS 0.00</td>
+          <td>Dealer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Goga ji</td>
+          <td></td>
+          <td>03217727595</td>
+          <td></td>
+          <td>People colony vehari</td>
+          <td>RS 11625.00</td>
+          <td>RS 0.00</td>
+          <td>Customer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+
+          <tr>
+          <td>3</td>
+          <td>Anam Ali</td>
+          <td></td>
+          <td>03456789876</td>
+          <td></td>
+          <td>Faisal town</td>
+          <td>RS 11625.00</td>
+          <td>RS 0.00</td>
+          <td>Customer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+
+          <tr>
+          <td>3</td>
+          <td>Asad Ali</td>
+          <td></td>
+          <td>0307987595</td>
+          <td></td>
+          <td>Sharqi colony vehari</td>
+          <td>RS 11625.00</td>
+          <td>RS 0.00</td>
+          <td>Customer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+
+          <tr>
+          <td>3</td>
+          <td>Kashif ali</td>
+          <td></td>
+          <td>03317726895</td>
+          <td></td>
+          <td>Behriya town</td>
+          <td>RS 11625.00</td>
+          <td>RS 0.00</td>
+          <td>Customer</td>
+          <td>No Route Assigned</td>
+          <td class="customer-actions">
+            <span class="customer-tag rp">RP</span>
+            <span class="customer-tag vh">VH</span>
+            <button>Edit</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+</body>
+</html>
