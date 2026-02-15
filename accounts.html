@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Customer Management</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -9,10 +10,16 @@
 
 <header class="topbar">
   <div class="left">
+    <div class="burger" onclick="toggleSidebar()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <a class="nav-dashboard" href="index.html">Dashboard</a>
     
 
     <nav class="tabs">
-      <span class="active"><a href="index.html" class="tab-link">Dashboard</a></span>
       <span class="active">Accounts</span>
     </nav>
   </div>
@@ -50,7 +57,7 @@
   </div>
 
   <!-- Table -->
-  <div class="customer-table-wrapper">
+  <div class="customer-table-wrapper table-container">
     <table class="customer-table">
       <thead>
         <tr>
@@ -183,4 +190,5 @@
 </div>
 
 </body>
+  <script src="script.js"></script>
 </html>

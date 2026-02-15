@@ -1,6 +1,39 @@
 function toggleSidebar() {
   document.getElementById("sidebar").classList.toggle("hide");
+  // On smaller screens, also toggle the top tabs into an open vertical menu
+  try {
+    const tabs = document.querySelector('.tabs');
+    if (window.innerWidth <= 900 && tabs) {
+      tabs.classList.toggle('open');
+    } else if (tabs) {
+      // Ensure mobile menu is closed when larger screen
+      tabs.classList.remove('open');
+    }
+  } catch (e) {
+    console.warn('Navbar toggle error', e);
+  }
 }
+
+function setTableDataLabels() {
+  try {
+    document.querySelectorAll('.table-container table').forEach(table => {
+      const headers = Array.from(table.querySelectorAll('thead th')).map(th => th.textContent.trim());
+      table.querySelectorAll('tbody tr').forEach(row => {
+        Array.from(row.children).forEach((td, i) => {
+          td.setAttribute('data-label', headers[i] || '');
+        });
+      });
+    });
+  } catch (e) {
+    console.warn('setTableDataLabels error', e);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  setTableDataLabels();
+});
+
+window.addEventListener('resize', () => setTableDataLabels());
 
 
 const salesTrend = new Chart(document.getElementById('salesTrend'), {

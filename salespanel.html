@@ -2,20 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sales Panel</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="topbar">
+<header class="topbar no-burger">
   <div class="left">
+    <div class="burger" onclick="toggleSidebar()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
     
+    <a class="nav-dashboard" href="index.html">Dashboard</a>
 
     <nav class="tabs">
-      <span class="active"><a href="index.html" style="color:white; text-decoration:none;">Dashboard</a></span>
-      
       <span class="active">Sales Panel</span>
-      
     </nav>
   </div>
 </header>
@@ -60,7 +64,7 @@
 <div class="content">
 
   <!-- Table  -->
-  <div class="table-section">
+  <div class="table-section table-container">
     <table>
       <thead>
         <tr>
@@ -143,4 +147,5 @@
 </div>
 
 </body>
+<script src="script.js"></script>
 </html>
